@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mineru-local-mcp-kit"
+version = "1.1.0"
+description = "Local PDF parsing with hardware routing, recoverable batches and MCP tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+mineru-local-mcp = "mineru_local_mcp.server:main"
+
+[tool.setuptools]
+packages = ["mineru_local_mcp"]
